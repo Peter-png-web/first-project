@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+<style>
+
+    *{
+        margin: 0;
+        padding: 0;
+        font-family: sans-serif;
+        background: w;
+    }
+
+    .hero{
+        width: 100%;
+        height: 100vh;
+        background-image: url(p\,j.jpg);
+        background-size: cover;
+        background-position: center;
+        position: relative;
+        overflow: hidden;
+        background-repeat: no-repeat;
+    }
+
+    .logo{
+        width: 100px;
+        cursor: pointer;
+    }
+
+    .navbar{
+        width: 85%;
+        height: 15%;
+        margin: auto;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
+
+    button{
+        color: #fbfcfd;
+        padding: 10px 25px;
+        background: transparent;
+        border: 1px solid #fff;
+        border-radius: 20px;
+        outline: none;
+        cursor: pointer;
+    }
+
+    .content{
+        color: #fbfcfd;
+        position: absolute;
+        top: 50%;
+        left: 8%;
+        transform: translateY(-50%);
+        z-index: 2;
+    }
+
+    h1{
+        font-size: 80px;
+        margin: 10px 0 30px;
+        line-height: 80px;
+    }
+
+    .side-bar{
+        width: 50px;
+        height: 100vh;
+        background: linear-gradient(#00545d, #000729);
+        position: absolute;
+        right: 0;
+        top: 0;
+    }
+
+    .bubbles {
+    position: absolute;
+    bottom: -70px;
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.bubbles img {
+    width: 50px;
+    animation: bubble 7s linear infinite;
+    opacity: 0.6;
+}
+
+/* animation */
+@keyframes bubble {
+    0% {
+        transform: translateY(0);
+        opacity: 0;
+    }
+
+     50% {
+       
+        opacity: 1;
+     }
+
+    70% {
+        opacity: 1;
+    }
+    100% {
+        transform: translateY(-80vh);
+        opacity: 0;
+    }
+}
+
+.bubbles img:nth-child(1) { width: 80px; animation-delay: 2s; }
+.bubbles img:nth-child(2) { width: 70px; animation-delay: 1s; }
+.bubbles img:nth-child(3) { width: 90px; animation-delay: 3s; }
+.bubbles img:nth-child(4) { width: 60px; animation-delay: 4.5s; }
+.bubbles img:nth-child(5) { width: 100px; animation-delay: 3s; }
+.bubbles img:nth-child(6) { width: 100px; animation-delay: 6s; }
+.bubbles img:nth-child(7) { width: 100px; animation-delay: 7s; }
+    
+</style>
+
+</head>
+<body>
+   <div class="hero">
+    <div class="navbar">
+        <img src="im.p.png" class="logo">
+        <button type="button">Sign Up</button>
+    </div>
+
+      <div class="content">
+           <small>Welcome to our</small>
+           <h1>World's <br>Creative Studio</h1>
+           <button type="button">Take a tour</button>
+    </div>
+
+
+
+    <div class="bubbles">
+        <img src="bubbles-11528203046jvpm8or5h0.png" >
+        <img src="bubbles-11528203046jvpm8or5h0.png" >
+        <img src="bubbles-11528203046jvpm8or5h0.png" >
+        <img src="bubbles-11528203046jvpm8or5h0.png" >
+        <img src="bubbles-11528203046jvpm8or5h0.png" >
+        <img src="bubbles-11528203046jvpm8or5h0.png" >
+        <img src="bubbles-11528203046jvpm8or5h0.png" >
+        <img src="bubbles-11528203046jvpm8or5h0.png" >
+    </div>
+   </div> 
+</body>
+</html>
